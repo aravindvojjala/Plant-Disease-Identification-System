@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+pillow
+numpy
+python-multipart
+requests
+tensorflow
+tensorflow-serving-api
+matplotlib
+notebook
+tensorflow-addons
+tensorflow-model-optimization
