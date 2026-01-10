@@ -67,8 +67,8 @@ The application is designed to be:
 
 ## 🖥️ Application Screenshots
 
-### 🔹 Image Upload
-[![Image Upload](screenshorts/image%201.png)](screenshots/image%201.png)
+### 🔹 Home & Image Upload
+[![Home & Image Upload](screenshorts/image%201.png)](screenshots/image%201.png)
 
 ### 🔹 Prediction Result
 [![Prediction Result](screenshorts/image%202.png)](screenshots/image%202.png)
