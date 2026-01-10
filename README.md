@@ -67,6 +67,8 @@ The application is designed to be:
 
 ## 🖥️ Application Screenshots
 
+[![Plant Disease Home](screenshorts/image%201.png)](screenshorts/image%201.png)
+
 ### 🔹 Image Upload
 ![Upload](screenshots/image%201.png)
 
