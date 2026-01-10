@@ -67,10 +67,10 @@ The application is designed to be:
 
 ## 🖥️ Application Screenshots
 
-[![Plant Disease Home](screenshorts/image%201.png)](screenshots/image%201.png)
+###[![Plant Disease Home](screenshorts/image%201.png)](screenshots/image%201.png)
 
 ### 🔹 Image Upload
-![Upload](screenshots/image%201.png)
+[![Upload](screenshorts/image%201.png)](screenshots/image%201.png)
 
 ### 🔹 Prediction Result
 ![Result](screenshots/image%202.png)
