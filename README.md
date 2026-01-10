@@ -66,6 +66,7 @@ plant_disease_identification/
 │       └── image 2.png
 ├── Dockerfile
 └── README.md
+```
 
 ### Application Workflow
 
