@@ -77,13 +77,9 @@ plant_disease_identification/
 5. Disease name & confidence score displayed
 
 ## 🖥️ Application Screenshots
-Screenshots of the application UI and prediction results are included in the `screenshots/` directory for reference.
 
 ### [🔹 Home & Image Upload ](screenshots/image%201.png)
-[![Home & Image Upload](screenshorts/image%201.png)](screenshots/image%201.png)
-
-### 🔹 Prediction Result
-[![Prediction Result](screenshorts/image%202.png)](screenshots/image%202.png)
+### [🔹 Prediction Result](screenshots/image%202.png)
 
 ## ⚙️ Run Locally (Without Docker)
 
