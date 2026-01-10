@@ -62,7 +62,7 @@ plant_disease_identification/
 │   ├── potato_1.keras
 │   └── tomato_1.keras
 ├── screenshots/
-│       ├── image 1.png
+│       ├── image 1.png image%201.png
 │       └── image 2.png
 ├── Dockerfile
 └── README.md
