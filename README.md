@@ -106,12 +106,14 @@ docker run -p 8000:8000 -p 8501:8501 plant-disease-identification
 The application is available as a pre-built Docker image on Docker Hub.
 
 👉 **Docker Hub Repository:**  
-https://hub.docker.com/r/<your_dockerhub_username>/plant-disease-identification
+https://hub.docker.com/r/aravindvojjala/plant-disease-identification
 
 ### Pull Image
 ```bash
-docker pull <your_dockerhub_username>/plant-disease-identification'''
+docker pull aravindvojjala/plant-disease-identification
+```
 
 ### Run Image
 '''bash
-docker run -p 8000:8000 -p 8501:8501 <your_dockerhub_username>/plant-disease-identification'''
+docker run -p 8000:8000 -p 8501:8501 aravindvojjala/plant-disease-identification
+```
