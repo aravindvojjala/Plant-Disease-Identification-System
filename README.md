@@ -86,6 +86,8 @@ plant_disease_identification/
 ### 🔹 Prediction Result
 [![Prediction Result](screenshorts/image%202.png)](screenshots/image%202.png)
 
+##⚙️ Run Locally (Without Docker)
+
 ```bash
 pip install -r requirements.txt
 uvicorn main:app --host 0.0.0.0 --port 8000
@@ -100,3 +102,11 @@ streamlit run app.py
 ```bash
 docker build -t plant-disease-identification .
 docker run -p 8000:8000 -p 8501:8501 plant-disease-identification
+
+---
+
+## 🌐 Access Application
+
+```md
+- **FastAPI API** → http://localhost:8000  
+- **Streamlit UI** → http://localhost:8501
