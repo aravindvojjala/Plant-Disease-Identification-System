@@ -73,13 +73,8 @@ The application is designed to be:
 
 ## 🖥️ Application Screenshots
 
-### 🔹 Home Page
-![Home UI](assets/screenshots/ui_home.png)
-
 ### 🔹 Image Upload
-![Upload](assets/screenshots/upload.png)
+![Upload](screenshots/image 1.png)
 
 ### 🔹 Prediction Result
-![Result](assets/screenshots/result.png)
-
-> 📌 You can add or replace screenshots inside the `assets/screenshots/` folder.
+![Result](screenshots/image 2.png)
