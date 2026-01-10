@@ -78,7 +78,7 @@ plant_disease_identification/
 
 ## 🖥️ Application Screenshots
 
-### 🔹 Home & Image Upload ![Home & Image Upload](screenshots/image%201.png)
+### ![🔹 Home & Image Upload ](screenshots/image%201.png)
 [![Home & Image Upload](screenshorts/image%201.png)](screenshots/image%201.png)
 
 ### 🔹 Prediction Result
