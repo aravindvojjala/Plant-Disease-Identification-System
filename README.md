@@ -55,14 +55,8 @@ The application is designed to be:
 ## 📂 Project Structure
 
 
-⚠️ **Important**: Notice the triple backticks  
-(```text) → GitHub uses this to format structure properly.
+### Application Workflow
 
----
-
-### 3️⃣ Application Workflow
-
-```md
 ## 🔄 Application Workflow
 
 1. User selects **Plant Type** (Potato / Tomato)
