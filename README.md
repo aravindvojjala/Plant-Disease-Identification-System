@@ -88,7 +88,7 @@ plant_disease_identification/
 
 ## ⚙️ Run Locally (Without Docker)
 
-```bash
+``` bash
 pip install -r requirements.txt
 uvicorn main:app --host 0.0.0.0 --port 8000
 streamlit run app.py
