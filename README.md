@@ -62,8 +62,8 @@ plant_disease_identification/
 │   ├── potato_1.keras
 │   └── tomato_1.keras
 ├── screenshots/
-│       ├── image 1.png image%201.png
-│       └── image 2.png
+│       ├── image%201.png
+│       └── image%202.png
 ├── Dockerfile
 └── README.md
 ```
@@ -114,6 +114,12 @@ docker pull aravindvojjala/plant-disease-identification
 ```
 
 ### Run Image
-'''bash
+```bash
 docker run -p 8000:8000 -p 8501:8501 aravindvojjala/plant-disease-identification
+```
+
+### Stop Container
+```bash
+docker ps
+docker stop <container_id>
 ```
