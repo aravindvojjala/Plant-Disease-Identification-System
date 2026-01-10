@@ -86,15 +86,12 @@ plant_disease_identification/
 ### 🔹 Prediction Result
 [![Prediction Result](screenshorts/image%202.png)](screenshots/image%202.png)
 
-##⚙️ Run Locally (Without Docker)
+## ⚙️ Run Locally (Without Docker)
 
 ```bash
 pip install -r requirements.txt
 uvicorn main:app --host 0.0.0.0 --port 8000
 streamlit run app.py
-
-
----
 
 ## 🐳 Run Using Docker
 
