@@ -68,8 +68,6 @@ plant_disease_identification/
 └── README.md
 ```
 
-### Application Workflow
-
 ## 🔄 Application Workflow
 
 1. User selects **Plant Type** (Potato / Tomato)
@@ -80,7 +78,7 @@ plant_disease_identification/
 
 ## 🖥️ Application Screenshots
 
-### 🔹 Home & Image Upload
+### 🔹 Home & Image Upload [![Home & Image Upload](screenshorts/image%201.png)](screenshots/image%201.png)
 [![Home & Image Upload](screenshorts/image%201.png)](screenshots/image%201.png)
 
 ### 🔹 Prediction Result
@@ -102,7 +100,6 @@ docker run -p 8000:8000 -p 8501:8501 plant-disease-identification
 ```
 
 ## 🌐 Access Application
-```
+
 - **FastAPI API** → http://localhost:8000  
 - **Streamlit UI** → http://localhost:8501
-```
