@@ -110,8 +110,8 @@ https://hub.docker.com/r/<your_dockerhub_username>/plant-disease-identification
 
 ### Pull Image
 ```bash
-docker pull <your_dockerhub_username>/plant-disease-identification
+docker pull <your_dockerhub_username>/plant-disease-identification'''
 
 ### Run Image
 '''bash
-docker run -p 8000:8000 -p 8501:8501 <your_dockerhub_username>/plant-disease-identification
+docker run -p 8000:8000 -p 8501:8501 <your_dockerhub_username>/plant-disease-identification'''
