@@ -100,3 +100,14 @@ docker run -p 8000:8000 -p 8501:8501 plant-disease-identification
 
 - **FastAPI API** → http://localhost:8000  
 - **Streamlit UI** → http://localhost:8501
+
+## 🐳 Docker Image
+
+The application is available as a pre-built Docker image on Docker Hub.
+
+👉 **Docker Hub Repository:**  
+https://hub.docker.com/r/<your_dockerhub_username>/plant-disease-identification
+
+### Pull Image
+```bash
+docker pull <your_dockerhub_username>/plant-disease-identification
