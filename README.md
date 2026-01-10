@@ -45,7 +45,7 @@ The application is designed to be:
 | Backend API | FastAPI |
 | Frontend UI | Streamlit |
 | Containerization | Docker |
-| Deployment | Docker Hub, Azure, Google Cloud |
+| Deployment | Docker Hub |
 
 ---
 
