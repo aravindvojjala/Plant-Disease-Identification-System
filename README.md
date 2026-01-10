@@ -95,15 +95,11 @@ streamlit run app.py
 
 ## 🐳 Run Using Docker
 
-```md
 ```bash
 docker build -t plant-disease-identification .
 docker run -p 8000:8000 -p 8501:8501 plant-disease-identification
 
----
-
 ## 🌐 Access Application
 
-```md
 - **FastAPI API** → http://localhost:8000  
 - **Streamlit UI** → http://localhost:8501
