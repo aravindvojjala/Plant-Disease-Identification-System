@@ -1,41 +1,38 @@
 # 🌿 Plant Disease Identification System
 
-An AI-powered web application that identifies Potato and Tomato plant diseases from leaf images using Deep Learning.
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-red)
+![Docker](https://img.shields.io/badge/Docker-Containerization-blue)
 
-
-![Python](https://img.shields.io/badge/Python-3.10-blue.svg)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange.svg)
-![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green.svg)
-![Streamlit](https://img.shields.io/badge/Streamlit-Frontend-red.svg)
-![Docker](https://img.shields.io/badge/Docker-Containerized-blue.svg)
-![Status](https://img.shields.io/badge/Status-Production%20Ready-success.svg)
-
-An **AI-powered Plant Disease Identification system** that detects **Potato and Tomato leaf diseases** using **Deep Learning (CNNs)** with a modern **FastAPI + Streamlit** architecture.
+An **AI-powered web application** that identifies **Potato and Tomato plant diseases** from leaf images using **Deep Learning (CNNs)** with a modern **FastAPI + Streamlit** architecture.
 
 ---
 
 ## 🚀 Project Overview
 
 Plant diseases can significantly reduce crop yield if not detected early.  
-This project provides a **real-time, web-based solution** that allows users to upload plant leaf images and instantly receive disease predictions with confidence scores.
+This project provides a **real-time, web-based solution** that allows users to upload plant leaf images and instantly receive **disease predictions with confidence scores**.
 
 The application is designed to be:
-- Accurate
-- Scalable
-- User-friendly
-- Cloud & Docker ready
+
+- ✅ Accurate  
+- ✅ Scalable  
+- ✅ User-friendly  
+- ✅ Docker & Cloud ready  
 
 ---
 
 ## 🧠 Key Features
 
-- 🌱 Supports **Potato & Tomato leaf disease detection**
-- 🧠 CNN-based Deep Learning models (TensorFlow/Keras)
-- ⚡ FastAPI REST API for predictions
-- 🎨 Interactive Streamlit Web UI
-- 📊 Confidence score with predictions
-- 🐳 Fully Dockerized
-- ☁️ Ready for Azure & Google Cloud deployment
+- 🌱 Supports **Potato & Tomato** leaf disease detection  
+- 🧠 CNN-based Deep Learning models (TensorFlow / Keras)  
+- ⚡ FastAPI REST API for model inference  
+- 🎨 Interactive Streamlit Web UI  
+- 📊 Confidence score with predictions  
+- 🐳 Fully Dockerized  
+- ☁️ Ready for Azure & Google Cloud deployment  
 
 ---
 
@@ -54,6 +51,21 @@ The application is designed to be:
 
 ## 📂 Project Structure
 
+```text
+plant_disease_identification/
+│
+├── main.py              # FastAPI backend
+├── app.py               # Streamlit frontend
+├── start.sh             # Runs FastAPI & Streamlit
+├── requirements.txt     # Dependencies
+├── models/
+│   ├── potato_1.keras
+│   └── tomato_1.keras
+├── screenshots/
+│       ├── image 1.png
+│       └── image 2.png
+├── Dockerfile
+└── README.md
 
 ### Application Workflow
 
@@ -61,7 +73,7 @@ The application is designed to be:
 
 1. User selects **Plant Type** (Potato / Tomato)
 2. Uploads a **leaf image**
-3. Streamlit sends image to FastAPI
+3. Streamlit sends the image to FastAPI
 4. CNN model performs inference
 5. Disease name & confidence score displayed
 
@@ -72,3 +84,18 @@ The application is designed to be:
 
 ### 🔹 Prediction Result
 [![Prediction Result](screenshorts/image%202.png)](screenshots/image%202.png)
+
+```bash
+pip install -r requirements.txt
+uvicorn main:app --host 0.0.0.0 --port 8000
+streamlit run app.py
+
+
+---
+
+## 🐳 Run Using Docker
+
+```md
+```bash
+docker build -t plant-disease-identification .
+docker run -p 8000:8000 -p 8501:8501 plant-disease-identification
